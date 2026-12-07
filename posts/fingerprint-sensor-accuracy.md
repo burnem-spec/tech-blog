@@ -34,12 +34,31 @@ I will lock my laptop and attempt to unlock it using the same registered fingerp
 A rejection occurs when a fingerprint sensor cannot recognize the fingerprint of the person trying to unlock it (me). I will calculate the rejection rate for each condition by dividing the number of unsuccessful attempts by the total number of attempts and multiplying it by 100.
 
 # **Experimental results**
-Finger condition	Total attempts	Successful	Failed	Success rate	False rejection rate
-Clean and dry	         20	           20	        0	        100%	                0%
-Wet	                   10            	0	        10	       0%	                 100%
-Dirty	                 20            	0	        20	       0%	                 100%
-Different angle	       20	           14	        6	        70%	                  30%
-Total	                 70	           34	        36	      48.6%	               51.4%
+### Fingerprint Sensor Accuracy Results
+
+| Fingerprint Condition | Total Attempts | Successful Attempts | Failed Attempts | Success Rate | False Rejection Rate |
+|---|---|---|---|---|---|
+| Clean and dry | 20 | 20 | 0 | 100% | 0% |
+| Wet | 10 | 0 | 10 | 0% | 100% |
+| Dirty | 20 | 0 | 20 | 0% | 100% |
+| Different angle | 20 | 14 | 6 | 70% | 30% |
+| **Total** | **70** | **34** | **36** | **48.6%** | **51.4%** |
+### Chart: Fingerprint Recognition Success and Failure Rates
+
+| Finger Condition | Recognition Results | Success Rate | False Rejection Rate |
+|---|---|---|---|
+| Clean and dry | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | 100% | 0% |
+| Wet | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 | 0% | 100% |
+| Dirty | 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 | 0% | 100% |
+| Different angle | 🟩🟩🟩🟩🟩🟩🟩🟥🟥🟥 | 70% | 30% |
+
+**Chart Key:**
+
+- 🟩 Successful fingerprint recognition
+- 🟥 Failed fingerprint recognition
+- Each square represents 10%.
+
+**Source:** My fingerprint sensor experiment, consisting of 70 total attempts.
 
 Analysis: What patterns did I find?
 Some of the key questions that I had about this project were why would a fingerprint sensor reject a fingerprint belonging to the right person? It is because fingerprint sensors depend on the detection of ridges and valleys that exist on fingerprints of an individual. If there is any kind of interference with the working of the sensor then it will find it hard to detect the fingerprint of the individual.
@@ -49,6 +68,14 @@ Interference from moisture in the form of sweat would prevent the sensor from ca
 Based on my experiment Clean and dry performed best, Wet and dirt performed worst and the results surprised me a bit that when my finger was dirty my laptop could not detect my finger at all. I thought I'd at least have one successful attempt
 
 # Comparison of Fingerprint Recognition and Other Secuirty Methods:
+### Security Method Comparison Chart
+
+| Security Method | Authentication Type | Advantages | Limitations |
+|---|---|---|---|
+| **Touch ID** | Fingerprint recognition | Quick, convenient, and easy to use | Affected by moisture, dirt, and finger placement |
+| **Face ID** | Facial recognition | Hands-free and does not require a fingerprint | Can be affected by facial obstructions and positioning |
+| **Windows Hello** | Fingerprint, facial recognition, or PIN | Offers multiple authentication options | Biometric reliability depends on the device and its sensors |
+| **Traditional Password** | Character-based authentication | Does not require biometric sensors | Can be forgotten, guessed, or stolen |
 
 There are many different methods of security which people use for protecting their devices as well as their private information. The touch ID works using the fingerprint of an individual but is influenced by factors such as moisture, dirt, and the wrong way of putting the finger on the screen. The face ID uses facial recognition to identify an individual, however, this method is influenced by the presence and positioning of someones face. Windows hello works using fingerprint, facial recognition or PIN and this method also works if the hardware quality of the device is high. Finally, traditional passwords require entering of a certain set of characters by a user but may be forgotten, guessed or stolen.
 
